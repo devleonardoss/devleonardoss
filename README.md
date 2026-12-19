@@ -44,7 +44,7 @@ Atuo com Linux, Cloud Computing, contentorização, automação, observabilidade
 
 ---
 
-## 💡 Na prática
+## 💡 Hands-on Experience
 
 - **Exposição segura** de serviços com Cloudflare Tunnel e Traefik, sem portas abertas
 - **Infraestrutura self-hosted** em produção com Docker Swarm
